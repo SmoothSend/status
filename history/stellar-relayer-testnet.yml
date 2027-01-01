@@ -1,7 +1,7 @@
 url: https://stellar-relayer.onrender.com/health
-status: down
-code: 503
-responseTime: 126
-lastUpdated: 2026-12-31T03:25:47.222Z
+status: up
+code: 200
+responseTime: 248
+lastUpdated: 2027-01-01T03:31:33.686Z
 startTime: 2026-03-09T22:17:42.388Z
 generator: Upptime <https://github.com/upptime/upptime>
